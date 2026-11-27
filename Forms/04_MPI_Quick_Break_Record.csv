@@ -1,0 +1,6 @@
+﻿MPI model,MPI S/N,Ngay,Probe ID,Tai ID,Scope ID,Nguon Hz,Che do,Coil ID mm,So vong,Dong yeu cau A,Dong thuc A,Shot time s,Shot no,Peak dau shot V,Peak cuoi shot V co dau,Do lon peak cuoi V,Hieu chinh V,Peak hieu chinh V,Waveform file,Hop le,Ly do neu invalid,MIN 5 shot V,U V,Nguong V,Decision rule,Ket luan,Nguoi thuc hien,Nguoi duyet,Moc ngat doc lap / kenh,Thoi diem ngat s,Cua so danh gia s,Peak nho / gioi han phat hien,Tat ca shot goc / ID
+,,,,,,50,3-phase FWDC,,,,,0.5,1,,,,,,,,,,,,,,,,,,,,
+,,,,,,50,3-phase FWDC,,,,,0.5,2,,,,,,,,,,,,,,,,,,,,
+,,,,,,50,3-phase FWDC,,,,,0.5,3,,,,,,,,,,,,,,,,,,,,
+,,,,,,50,3-phase FWDC,,,,,0.5,4,,,,,,,,,,,,,,,,,,,,
+,,,,,,50,3-phase FWDC,,,,,0.5,5,,,,,,,,,,,,,,,,,,,,

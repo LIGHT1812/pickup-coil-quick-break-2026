@@ -1,0 +1,38 @@
+{
+  "nominal": {
+    "OD_mm": 31.75,
+    "width_mm": 15.875,
+    "pitch_mm": 0.112,
+    "alignment": "left",
+    "turns_per_layer": 141,
+    "layers": 8,
+    "length_m": 102.24516866311936,
+    "L_mH": 33.13863429934485,
+    "NA_m2turn": 0.8320724909155753,
+    "OD_after_mm": 33.542,
+    "turn_centroid_mm": -0.09318399999999996,
+    "R25_vendor_low": 206.8405038750617,
+    "R25_vendor_high": 233.21683829058117
+  },
+  "centered_last_layer": {
+    "OD_mm": 31.75,
+    "width_mm": 15.875,
+    "pitch_mm": 0.112,
+    "alignment": "center",
+    "turns_per_layer": 141,
+    "layers": 8,
+    "length_m": 102.24516866311936,
+    "L_mH": 33.371091939182094,
+    "NA_m2turn": 0.8320724909155753,
+    "OD_after_mm": 33.542,
+    "turn_centroid_mm": 0.0,
+    "R25_vendor_low": 206.8405038750617,
+    "R25_vendor_high": 233.21683829058117
+  },
+  "sampled_min_length_m": 101.68361525947547,
+  "sampled_max_length_m": 102.92490878239124,
+  "sampled_min_L_mH": 32.764539292761604,
+  "sampled_max_L_mH": 33.85798772474044,
+  "sampled_min_R25_ohm": 205.70448942585915,
+  "sampled_max_R25_ohm": 234.7672963078022
+}

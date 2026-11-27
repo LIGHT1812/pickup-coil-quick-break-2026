@@ -1,0 +1,10 @@
+﻿Case,OD mm,Winding width mm,Pitch mm,Bare diameter mm,R25 ohm,Wheeler mH,NA m2 turns,Status
+nominal,31.75,15.875,0.112,0.100715579,225.6177,33.4319,0.832072,theory; not manufacturer tolerance
+OD low,31.65,15.875,0.112,0.100715579,224.9245,33.2667,0.826968,theory; not manufacturer tolerance
+OD high,31.85,15.875,0.112,0.100715579,226.3109,33.5972,0.837193,theory; not manufacturer tolerance
+width low,31.75,15.625,0.112,0.100715579,225.7047,33.757,0.83272,theory; not manufacturer tolerance
+width high,31.75,16.125,0.112,0.100715579,225.5323,33.2608,0.831437,theory; not manufacturer tolerance
+pitch small,31.75,15.875,0.109,0.100715579,225.3234,33.5406,0.829886,theory; not manufacturer tolerance
+pitch large,31.75,15.875,0.119,0.100715579,226.332,33.5271,0.837396,theory; not manufacturer tolerance
+illustrative bare d low,31.75,15.875,0.112,0.0987,234.9266,33.4319,0.832072,theory; not manufacturer tolerance
+illustrative bare d high,31.75,15.875,0.112,0.1027,216.9829,33.4319,0.832072,theory; not manufacturer tolerance
