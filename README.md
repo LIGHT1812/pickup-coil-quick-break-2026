@@ -1,12 +1,11 @@
-# Air Core Pickup Coil – Quick Break MPI | R05
+# Air Core Pickup Coil – Quick Break MPI | R08-Web
 
-Giải nén toàn bộ ZIP, mở `00_Huong_dan_Pickup_Coil.html` bằng Chrome/Edge. R05 thay R04 về hướng dẫn, dung sai sàng lọc, kiểm soát tải và phương pháp. Bản vẽ cơ khí R04 giữ nguyên vì không đổi hình học. Các PDF nguồn giữ nguyên; tài liệu mới là liên kết trực tuyến.
+Mở `index.html` trên GitHub Pages hoặc giải nén toàn bộ gói để đọc ngoại tuyến. R07 kế thừa R06 sửa giao diện, nhập số thập phân, thông báo lỗi và phóng sơ đồ; giữ nguyên thiết kế, dung sai và mô hình R05.
 
-Đọc `Review/Independent_Review_R05.md` để xem kết quả rà soát. Các script Python dùng NumPy/SciPy; `Independent_Carlson_Check.py` tạo CSV/JSON độc lập theo mô hình vòng tròn. Công cụ HTML dùng Wheeler, không phải Maxwell. DCR dự kiến 225,62 Ω tại 25°C theo AWG lý tưởng; sàng lọc sơ bộ 205–240 Ω theo datasheet tham khảo và hình học, ưu tiên tính theo lô dây. Không coi DCR/L là giới hạn MIL. Chưa có dữ liệu phần cứng hoặc phê duyệt sử dụng.
+Bản công khai không chứa chứng chỉ nội bộ, URL Drive ASTM hoặc bản sao ba PDF Magnaflux/ASNT. Tra tài liệu lịch sử tại thư viện nhà phát hành theo trích dẫn; không coi tài liệu đời mới là cùng revision. MIL-M-6867C là căn cứ kỹ thuật lịch sử đã bị hủy bỏ. Các phiếu trống và công cụ tính không phải phê duyệt phương pháp.
 
-Tài liệu nội bộ: không đăng nguyên bộ lên GitHub công khai/Pages; kiểm tra quyền phân phối. `SHA256SUMS.txt` kiểm tra tính toàn vẹn.
+Kiểm tra `SHA256SUMS.txt` trước triển khai. Thay cây tệp hiện hành theo đúng gói này; không chỉ ghi đè các file mới. Các blob cũ trên lịch sử Git có thể còn truy cập, việc xử lý lịch sử cần quyết định riêng của chủ repository.
 
+R07 chỉ sửa nhận diện revision ở tiêu đề, banner, footer, hướng dẫn chia sẻ và README; thiết kế R05 và mã tính/CSS R06 giữ nguyên. Bản ứng viên chưa được Work nghiệm thu độc lập hoặc phê duyệt phát hành.
 
-## Bản đăng GitHub Pages
-
-Bản công bố trên GitHub Pages giữ nguyên nội dung kỹ thuật, theme, bố cục, sơ đồ và công cụ tính toán của R05; chỉ loại trừ `PDF/09_Scope_Generator_Cert_2026.pdf` (chứng chỉ hiệu chuẩn nội bộ — không công bố) và thay 2 liên kết tới file này trong trang chính bằng văn bản thường. `SHA256SUMS.txt` trong bản công bố chỉ bao gồm các file được đăng.
+R08 bổ sung tám thông số đầu vào, revision và cảnh báo vào nội dung sao chép; tách thông báo sao chép khỏi cảnh báo mô hình. Không đổi công thức, dung sai, miền nhập hay CSS. R08 là ứng viên chưa phê duyệt.

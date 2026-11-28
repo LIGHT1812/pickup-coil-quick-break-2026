@@ -21,7 +21,7 @@ Ngày: 27/11/2026. Đối tượng: package R04 và tài liệu PDF trong packag
 - [Circuits.dk](https://www.circuits.dk/calculator_multi_layer_aircore.htm); [CalcEngines](https://calcengines.com/electronics/capacitors-inductors/air-core-inductor-calculator/). eKalk chưa truy cập được trong lần này.
 
 ## Điểm chưa thể đóng
-Chưa đo nguyên mẫu, chưa xác nhận đáp ứng động/độ không đảm bảo đo, chưa có lô dây thực, lực kẹp và cấu hình máy cụ thể, chưa kiểm chứng phạm vi hiệu chuẩn scope/generator tại ngày dùng, chưa xác lập thẩm quyền phê duyệt VAECO/VILAS hoặc sự chấp thuận OEM/khách hàng. Dải 205–240 Ω và 29,8–36,4 mH chỉ là sàng lọc, không phải dung sai MIL. Mục tiêu ±0,2 V và s≤0,05 V là mục tiêu phát triển chờ phê duyệt. Không sử dụng hồ sơ để cấp kết luận MPI khi chưa xác nhận và phê duyệt.
+Chưa đo nguyên mẫu, chưa xác nhận đáp ứng động/độ không đảm bảo đo, chưa có lô dây thực, lực kẹp và cấu hình máy cụ thể, chưa kiểm chứng phạm vi hiệu chuẩn scope/generator tại ngày dùng, chưa xác lập thẩm quyền phê duyệt đơn vị sử dụng hoặc sự chấp thuận OEM/khách hàng. Dải 205–240 Ω và 29,8–36,4 mH chỉ là sàng lọc, không phải dung sai MIL. Mục tiêu ±0,2 V và s≤0,05 V là mục tiêu phát triển chờ phê duyệt. Không sử dụng hồ sơ để cấp kết luận MPI khi chưa xác nhận và phê duyệt.
 
 ## Kiểm tra package
 - HTML: kiểm tra Chromium với nội dung HTML được nạp trực tiếp (môi trường kiểm tra chặn truy cập file://). Giá trị mặc định, đổi bước quấn, đầu vào sai/quá lớn, reset, zoom, menu mobile: đạt; không lỗi JavaScript, mobile 390 px không tràn ngang trang.
