@@ -1,4 +1,4 @@
-# Air Core Pickup Coil – Quick Break MPI | R08-Web
+# Air Core Pickup Coil – Quick Break MPI | R10-Web
 
 Mở `index.html` trên GitHub Pages hoặc giải nén toàn bộ gói để đọc ngoại tuyến. R07 kế thừa R06 sửa giao diện, nhập số thập phân, thông báo lỗi và phóng sơ đồ; giữ nguyên thiết kế, dung sai và mô hình R05.
 
@@ -9,3 +9,7 @@ Kiểm tra `SHA256SUMS.txt` trước triển khai. Thay cây tệp hiện hành 
 R07 chỉ sửa nhận diện revision ở tiêu đề, banner, footer, hướng dẫn chia sẻ và README; thiết kế R05 và mã tính/CSS R06 giữ nguyên. Bản ứng viên chưa được Work nghiệm thu độc lập hoặc phê duyệt phát hành.
 
 R08 bổ sung tám thông số đầu vào, revision và cảnh báo vào nội dung sao chép; tách thông báo sao chép khỏi cảnh báo mô hình. Không đổi công thức, dung sai, miền nhập hay CSS. R08 là ứng viên chưa phê duyệt.
+
+R09 ứng viên: bổ sung trường hợp TBS2202B ở mục 7 và 10, không đổi thiết kế R05. Không chứa số serial, dữ liệu hay link CCHC nội bộ. Chưa nghiệm thu, chưa triển khai.
+
+R10 sửa lỗi Chromium bỏ dấu phẩy thập phân bằng ô text có parser riêng; cả tám trường giữ giới hạn R05. Chấp nhận dấu chấm hoặc phẩy thập phân, không hỗ trợ dấu nhóm hàng nghìn hoặc ký hiệu mũ. Dữ liệu sai khóa sao chép; kết quả copy dùng dấu chấm. R09 bổ sung TBS2202B được giữ nguyên. R10 chưa phê duyệt triển khai.
