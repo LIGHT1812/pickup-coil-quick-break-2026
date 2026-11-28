@@ -1,4 +1,4 @@
-# Air Core Pickup Coil – Quick Break MPI | R11-Web
+# Air Core Pickup Coil – Quick Break MPI | R12-Web
 
 Mở `index.html` trên GitHub Pages hoặc giải nén toàn bộ gói để đọc ngoại tuyến. R07 kế thừa R06 sửa giao diện, nhập số thập phân, thông báo lỗi và phóng sơ đồ; giữ nguyên thiết kế, dung sai và mô hình R05.
 
@@ -15,3 +15,5 @@ R09 ứng viên: bổ sung trường hợp TBS2202B ở mục 7 và 10, không �
 R10 sửa lỗi Chromium bỏ dấu phẩy thập phân bằng ô text có parser riêng; cả tám trường giữ giới hạn R05. Chấp nhận dấu chấm hoặc phẩy thập phân, không hỗ trợ dấu nhóm hàng nghìn hoặc ký hiệu mũ. Dữ liệu sai khóa sao chép; kết quả copy dùng dấu chấm. R09 bổ sung TBS2202B được giữ nguyên. R10 chưa phê duyệt triển khai.
 
 R11: số vòng chỉ nhận chữ số; bảy ô còn lại giữ quy tắc thập phân R10 và hiển thị giá trị diễn giải không nhóm hàng nghìn. Không thay đổi công thức, dung sai, giới hạn hoặc TBS2202B.
+
+R12: input ambiguity, exact decimal floor, single-layer occupied width, nonzero display. Nominal R05 unchanged.
